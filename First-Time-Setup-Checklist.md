@@ -43,4 +43,4 @@ Run these in IRC:
 !reload help
 ```
 
-[Screenshot placeholder: plugin list with core and extra labels]
+![Plugins list with core and extra labels](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginsPage.png)

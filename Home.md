@@ -30,8 +30,16 @@ Welcome to the Pyra wiki. This wiki is organized for two audiences:
 - [Common Problems and Fixes](Common-Problems-and-Fixes)
 - [FAQ](FAQ)
 
-## Suggested Screenshot Placeholders
+## Quick Visual Tour
 
-- [Screenshot placeholder: first successful Web UI login]
-- [Screenshot placeholder: Plugins page showing core and extra plugin sources]
-- [Screenshot placeholder: Partyline login prompt and successful login]
+First successful Web UI login:
+
+![Pyra login form](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PyraLoginForm.png)
+
+Plugins page with core and extra plugin sources:
+
+![Plugins page](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginsPage.png)
+
+Partyline login and session:
+
+![Partyline](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PartyLIne.png)

@@ -42,4 +42,4 @@ Recommended:
 - Restrict direct internet access to partyline port
 - Use HTTPS for all admin access
 
-[Screenshot placeholder: reverse proxy setup diagram]
+![Reverse proxy setup diagram](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/ReverseProxyDiagram.png)

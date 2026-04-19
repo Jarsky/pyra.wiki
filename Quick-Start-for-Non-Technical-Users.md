@@ -52,7 +52,7 @@ In Web UI:
 - Open Dashboard
 - Confirm connected server and joined channels
 
-[Screenshot placeholder: dashboard with connected status and channel list]
+![Connected dashboard](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/WebUI.png)
 
 ## Step 5: Add Another Admin
 

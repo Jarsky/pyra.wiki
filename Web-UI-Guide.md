@@ -27,7 +27,7 @@ Use Dashboard to quickly check:
 - Channel presence
 - Recent actions
 
-[Screenshot placeholder: dashboard cards and recent activity]
+![Dashboard view](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/WebUI.png)
 
 ## Channels
 
@@ -59,7 +59,7 @@ Plugin detail page supports:
 - Config vars editing
 - Script editing for extra plugins
 
-[Screenshot placeholder: plugin detail with vars editor and script editor]
+![Plugin detail editor](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginDetails.png)
 
 ## Settings and Logs
 

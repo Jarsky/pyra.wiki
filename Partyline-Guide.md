@@ -41,4 +41,4 @@ pybot-ctl console
 - Use SSH tunnel if remote access is needed
 - Rotate admin passwords regularly
 
-[Screenshot placeholder: successful partyline login and command output]
+![Partyline login and command output](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PartyLIne.png)

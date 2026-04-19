@@ -74,8 +74,16 @@ async def joke(bot, trigger):
     await bot.reply(trigger, f"{data.get('setup')} - {data.get('punchline')}")
 ```
 
-## Screenshot Placeholders
+## Related Screenshots
 
-- [Screenshot placeholder: Web UI plugin upload form]
-- [Screenshot placeholder: plugin detail variables editor]
-- [Screenshot placeholder: successful plugin reload status]
+Web UI plugin upload form:
+
+![Plugin upload form](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginUpload.png)
+
+Plugin detail variables/script editor:
+
+![Plugin detail view](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginDetails.png)
+
+Successful plugin reload feedback:
+
+![Plugin reload status](https://raw.githubusercontent.com/Jarsky/pyra/main/assets/screenshots/PluginReload.png)
