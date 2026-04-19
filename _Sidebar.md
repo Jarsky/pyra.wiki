@@ -10,6 +10,7 @@
 - [Plugin Examples and Snippets](Plugin-Examples-and-Snippets)
 - [Advanced Configuration](Advanced-Configuration)
 - [Docker and Production Deployment](Docker-and-Production-Deployment)
+- [Reverse Proxy Setup](Reverse-Proxy-Setup)
 - [Security Hardening Guide](Security-Hardening-Guide)
 - [Common Problems and Fixes](Common-Problems-and-Fixes)
 - [FAQ](FAQ)
